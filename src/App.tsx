@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Language } from './data/clinicData';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
